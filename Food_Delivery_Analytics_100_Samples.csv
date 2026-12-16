@@ -1,0 +1,101 @@
+﻿Order_ID,Order_Date,Customer_ID,Customer_Name,Restaurant_ID,Restaurant_Name,Order_Type,Food_Category,Food_Item,Quantity,Price_per_Item,Order_Amount,Food_Cost,Delivery_Cost,Other_Expenses,Profit,Payment_Method,Order_Status,Customer_Rating,Delivery_Time_Minutes,City,Area,Delivery_Partner,Restaurant_Type,Discount,Coupon_Code
+1001,2026-06-02,C1001,Customer_1,R003,Pizza Hut,Offline,Biryani,Chicken Biryani,1,180,180,90,45,25,20,Card,Cancelled,4.4,18,Chennai,Banjara Hills,Shadowfax,Both,0,NONE
+1002,2026-06-03,C1002,Customer_2,R005,Subway,Offline,Burger,Veg Burger,3,300,900,450,29,20,401,Card,Delivered,4.4,23,Bangalore,Gachibowli,Zomato,Veg,20,FOOD50
+1003,2026-06-16,C1003,Customer_3,R005,Subway,Offline,Burger,Zinger Burger,2,250,500,250,20,19,211,Cash,Cancelled,4.2,38,Bangalore,Indiranagar,Zomato,Veg,30,WELCOME
+1004,2026-06-19,C1004,Customer_4,R002,Dominos,Offline,Pizza,Margherita,4,220,880,440,44,11,385,Wallet,Pending,3.6,32,Bangalore,T Nagar,Swiggy,Both,30,FOOD50
+1005,2026-06-14,C1005,Customer_5,R003,Pizza Hut,Online,Pizza,Farmhouse,4,180,720,360,50,28,282,Wallet,Delivered,4.9,34,Mumbai,Banjara Hills,Zomato,Both,20,WELCOME
+1006,2026-06-20,C1006,Customer_6,R004,Biryani House,Online,Pizza,Margherita,3,250,750,375,34,17,324,Card,Delivered,3.7,25,Chennai,Indiranagar,Shadowfax,Non-Veg,20,SAVE20
+1007,2026-06-20,C1007,Customer_7,R005,Subway,Online,Sandwich,Chicken Sandwich,4,250,1000,500,47,14,439,UPI,Cancelled,3.6,35,Mumbai,Madhapur,Shadowfax,Veg,20,FOOD50
+1008,2026-06-16,C1008,Customer_8,R001,KFC,Offline,Biryani,Veg Biryani,3,180,540,270,43,20,207,UPI,Cancelled,4.8,38,Hyderabad,Banjara Hills,Shadowfax,Non-Veg,50,SAVE20
+1009,2026-06-22,C1009,Customer_9,R004,Biryani House,Offline,Burger,Zinger Burger,1,220,220,110,41,10,59,Cash,Cancelled,4,38,Mumbai,T Nagar,Shadowfax,Non-Veg,50,WELCOME
+1010,2026-06-19,C1010,Customer_10,R004,Biryani House,Online,Burger,Veg Burger,2,180,360,180,0,17,163,Wallet,Cancelled,4,32,Mumbai,Madhapur,Zomato,Non-Veg,0,NONE
+1011,2026-06-19,C1011,Customer_11,R005,Subway,Offline,Burger,Zinger Burger,2,180,360,180,34,30,116,Cash,Cancelled,4.9,39,Bangalore,Indiranagar,Swiggy,Veg,20,SAVE20
+1012,2026-06-17,C1012,Customer_12,R002,Dominos,Offline,Burger,Veg Burger,1,120,120,60,25,20,15,Cash,Pending,4.9,45,Bangalore,Indiranagar,Swiggy,Both,30,SAVE20
+1013,2026-06-07,C1013,Customer_13,R005,Subway,Offline,Burger,Zinger Burger,4,250,1000,500,30,15,455,Wallet,Pending,4.6,33,Hyderabad,Banjara Hills,Zomato,Veg,30,SAVE20
+1014,2026-06-03,C1014,Customer_14,R003,Pizza Hut,Online,Sandwich,Veg Sandwich,1,220,220,110,0,25,85,Wallet,Pending,3.7,31,Chennai,Gachibowli,Shadowfax,Both,0,NONE
+1015,2026-06-25,C1015,Customer_15,R005,Subway,Online,Burger,Zinger Burger,1,180,180,90,49,11,30,Wallet,Cancelled,4.3,36,Hyderabad,Gachibowli,Swiggy,Veg,30,FOOD50
+1016,2026-06-15,C1016,Customer_16,R003,Pizza Hut,Offline,Sandwich,Chicken Sandwich,4,120,480,240,33,27,180,Card,Cancelled,4.4,30,Chennai,Gachibowli,Zomato,Both,30,SAVE20
+1017,2026-06-11,C1017,Customer_17,R003,Pizza Hut,Offline,Sandwich,Veg Sandwich,1,350,350,175,29,14,132,Card,Cancelled,4.1,30,Mumbai,Indiranagar,Shadowfax,Both,50,SAVE20
+1018,2026-06-27,C1018,Customer_18,R005,Subway,Online,Burger,Zinger Burger,2,220,440,220,28,23,169,UPI,Pending,4.9,30,Vijayawada,Gachibowli,Swiggy,Veg,0,NONE
+1019,2026-06-24,C1019,Customer_19,R004,Biryani House,Online,Burger,Veg Burger,3,220,660,330,35,25,270,Wallet,Delivered,4,38,Chennai,Indiranagar,Swiggy,Non-Veg,30,FOOD50
+1020,2026-06-02,C1020,Customer_20,R002,Dominos,Online,Burger,Veg Burger,3,300,900,450,27,27,396,UPI,Delivered,3.8,32,Mumbai,Indiranagar,Swiggy,Both,30,SAVE20
+1021,2026-06-12,C1021,Customer_21,R005,Subway,Offline,Sandwich,Veg Sandwich,2,350,700,350,36,10,304,Card,Delivered,4.7,18,Mumbai,Madhapur,Zomato,Veg,20,FOOD50
+1022,2026-06-22,C1022,Customer_22,R002,Dominos,Online,Sandwich,Veg Sandwich,3,220,660,330,37,24,269,Wallet,Delivered,5,42,Mumbai,Indiranagar,Swiggy,Both,50,SAVE20
+1023,2026-06-13,C1023,Customer_23,R004,Biryani House,Online,Burger,Veg Burger,2,220,440,220,36,26,158,Card,Delivered,3.9,29,Chennai,Madhapur,Zomato,Non-Veg,20,WELCOME
+1024,2026-06-29,C1024,Customer_24,R002,Dominos,Online,Burger,Zinger Burger,2,180,360,180,0,24,156,Wallet,Cancelled,3.9,48,Chennai,Banjara Hills,Swiggy,Both,20,WELCOME
+1025,2026-06-25,C1025,Customer_25,R003,Pizza Hut,Online,Biryani,Veg Biryani,1,300,300,150,28,20,102,Cash,Pending,4.8,32,Chennai,Madhapur,Swiggy,Both,20,WELCOME
+1026,2026-06-20,C1026,Customer_26,R003,Pizza Hut,Offline,Sandwich,Veg Sandwich,4,250,1000,500,0,25,475,Wallet,Cancelled,4.1,46,Bangalore,Indiranagar,Swiggy,Both,30,WELCOME
+1027,2026-06-27,C1027,Customer_27,R005,Subway,Online,Pizza,Margherita,4,120,480,240,26,18,196,Cash,Delivered,3.6,32,Mumbai,Indiranagar,Zomato,Veg,30,SAVE20
+1028,2026-06-05,C1028,Customer_28,R005,Subway,Online,Biryani,Chicken Biryani,1,300,300,150,34,27,89,Cash,Pending,3.7,40,Chennai,Indiranagar,Shadowfax,Veg,30,SAVE20
+1029,2026-06-16,C1029,Customer_29,R002,Dominos,Online,Biryani,Chicken Biryani,1,250,250,125,39,12,74,Wallet,Pending,4.2,33,Hyderabad,Indiranagar,Shadowfax,Both,30,WELCOME
+1030,2026-06-29,C1030,Customer_30,R002,Dominos,Offline,Biryani,Chicken Biryani,1,120,120,60,31,11,18,Wallet,Delivered,4.5,35,Bangalore,T Nagar,Zomato,Both,0,NONE
+1031,2026-06-07,C1031,Customer_31,R001,KFC,Online,Sandwich,Veg Sandwich,3,180,540,270,0,12,258,Cash,Delivered,4.7,38,Vijayawada,Gachibowli,Shadowfax,Non-Veg,50,SAVE20
+1032,2026-06-05,C1032,Customer_32,R002,Dominos,Online,Burger,Veg Burger,3,220,660,330,44,23,263,Wallet,Delivered,4.2,35,Mumbai,Indiranagar,Zomato,Both,20,SAVE20
+1033,2026-06-13,C1033,Customer_33,R005,Subway,Online,Burger,Veg Burger,1,120,120,60,39,23,-2,UPI,Delivered,3.8,36,Vijayawada,Indiranagar,Zomato,Veg,30,WELCOME
+1034,2026-06-12,C1034,Customer_34,R004,Biryani House,Offline,Pizza,Farmhouse,1,250,250,125,26,24,75,Cash,Pending,3.8,45,Bangalore,T Nagar,Zomato,Non-Veg,0,NONE
+1035,2026-06-15,C1035,Customer_35,R001,KFC,Offline,Sandwich,Chicken Sandwich,4,350,1400,700,29,17,654,Wallet,Delivered,3.6,21,Vijayawada,Banjara Hills,Swiggy,Non-Veg,20,WELCOME
+1036,2026-06-03,C1036,Customer_36,R001,KFC,Offline,Sandwich,Chicken Sandwich,2,180,360,180,0,16,164,UPI,Delivered,3.8,24,Hyderabad,Indiranagar,Shadowfax,Non-Veg,50,WELCOME
+1037,2026-06-02,C1037,Customer_37,R002,Dominos,Offline,Sandwich,Veg Sandwich,1,300,300,150,25,23,102,UPI,Pending,4.4,18,Vijayawada,Banjara Hills,Shadowfax,Both,50,SAVE20
+1038,2026-06-30,C1038,Customer_38,R001,KFC,Online,Pizza,Farmhouse,1,120,120,60,22,20,18,Cash,Cancelled,4.4,20,Chennai,Madhapur,Zomato,Non-Veg,0,NONE
+1039,2026-06-06,C1039,Customer_39,R003,Pizza Hut,Online,Sandwich,Chicken Sandwich,4,300,1200,600,49,18,533,Cash,Cancelled,3.6,44,Mumbai,Banjara Hills,Shadowfax,Both,20,FOOD50
+1040,2026-06-11,C1040,Customer_40,R004,Biryani House,Online,Sandwich,Chicken Sandwich,1,250,250,125,26,26,73,Wallet,Pending,4.8,33,Vijayawada,Banjara Hills,Zomato,Non-Veg,50,SAVE20
+1041,2026-06-02,C1041,Customer_41,R001,KFC,Online,Burger,Veg Burger,2,300,600,300,0,12,288,Cash,Pending,4.2,43,Bangalore,Gachibowli,Shadowfax,Non-Veg,30,WELCOME
+1042,2026-06-06,C1042,Customer_42,R003,Pizza Hut,Online,Burger,Zinger Burger,2,180,360,180,31,10,139,Wallet,Cancelled,4.7,39,Chennai,Banjara Hills,Shadowfax,Both,50,WELCOME
+1043,2026-06-29,C1043,Customer_43,R001,KFC,Offline,Burger,Veg Burger,2,250,500,250,47,19,184,Card,Delivered,4.5,43,Vijayawada,Gachibowli,Swiggy,Non-Veg,50,WELCOME
+1044,2026-06-20,C1044,Customer_44,R001,KFC,Online,Burger,Zinger Burger,3,250,750,375,29,23,323,Cash,Cancelled,3.6,44,Mumbai,T Nagar,Shadowfax,Non-Veg,0,NONE
+1045,2026-06-01,C1045,Customer_45,R001,KFC,Offline,Pizza,Margherita,4,350,1400,700,25,20,655,UPI,Cancelled,3.7,16,Hyderabad,Banjara Hills,Swiggy,Non-Veg,30,FOOD50
+1046,2026-06-23,C1046,Customer_46,R004,Biryani House,Offline,Pizza,Margherita,2,350,700,350,40,25,285,UPI,Pending,4.3,22,Mumbai,T Nagar,Shadowfax,Non-Veg,0,NONE
+1047,2026-06-28,C1047,Customer_47,R004,Biryani House,Online,Burger,Zinger Burger,4,300,1200,600,31,29,540,Wallet,Delivered,3.6,37,Vijayawada,Indiranagar,Shadowfax,Non-Veg,0,NONE
+1048,2026-06-11,C1048,Customer_48,R003,Pizza Hut,Offline,Pizza,Margherita,4,120,480,240,0,14,226,UPI,Cancelled,3.8,15,Bangalore,Banjara Hills,Swiggy,Both,20,FOOD50
+1049,2026-06-14,C1049,Customer_49,R004,Biryani House,Online,Biryani,Veg Biryani,4,350,1400,700,30,19,651,Cash,Delivered,4.6,17,Chennai,Banjara Hills,Swiggy,Non-Veg,50,FOOD50
+1050,2026-06-14,C1050,Customer_50,R003,Pizza Hut,Online,Pizza,Farmhouse,3,120,360,180,22,18,140,UPI,Pending,3.8,36,Bangalore,Banjara Hills,Swiggy,Both,50,FOOD50
+1051,2026-06-05,C1051,Customer_51,R004,Biryani House,Online,Pizza,Margherita,4,180,720,360,43,27,290,Wallet,Cancelled,4,48,Mumbai,Banjara Hills,Shadowfax,Non-Veg,30,FOOD50
+1052,2026-06-15,C1052,Customer_52,R005,Subway,Online,Biryani,Chicken Biryani,3,300,900,450,42,13,395,Cash,Cancelled,4.7,42,Bangalore,Indiranagar,Shadowfax,Veg,50,WELCOME
+1053,2026-06-25,C1053,Customer_53,R005,Subway,Online,Sandwich,Veg Sandwich,4,180,720,360,35,27,298,Card,Cancelled,3.5,25,Chennai,Indiranagar,Swiggy,Veg,50,WELCOME
+1054,2026-06-22,C1054,Customer_54,R002,Dominos,Online,Burger,Veg Burger,4,120,480,240,44,10,186,Card,Cancelled,4.7,18,Mumbai,Gachibowli,Swiggy,Both,20,SAVE20
+1055,2026-06-20,C1055,Customer_55,R001,KFC,Online,Burger,Zinger Burger,1,220,220,110,37,29,44,Card,Pending,4.6,24,Mumbai,Banjara Hills,Zomato,Non-Veg,30,SAVE20
+1056,2026-06-12,C1056,Customer_56,R001,KFC,Online,Biryani,Chicken Biryani,2,250,500,250,44,29,177,UPI,Cancelled,3.8,40,Mumbai,Banjara Hills,Swiggy,Non-Veg,20,FOOD50
+1057,2026-06-27,C1057,Customer_57,R005,Subway,Online,Sandwich,Chicken Sandwich,4,300,1200,600,47,29,524,Cash,Pending,4.9,34,Mumbai,Indiranagar,Swiggy,Veg,0,NONE
+1058,2026-06-10,C1058,Customer_58,R003,Pizza Hut,Offline,Burger,Veg Burger,1,350,350,175,35,13,127,UPI,Cancelled,4.6,15,Chennai,Gachibowli,Zomato,Both,0,NONE
+1059,2026-06-22,C1059,Customer_59,R001,KFC,Offline,Burger,Zinger Burger,1,220,220,110,38,30,42,UPI,Cancelled,4.4,18,Bangalore,T Nagar,Shadowfax,Non-Veg,0,NONE
+1060,2026-06-01,C1060,Customer_60,R003,Pizza Hut,Offline,Burger,Zinger Burger,4,350,1400,700,45,21,634,Wallet,Cancelled,3.9,29,Bangalore,Madhapur,Swiggy,Both,0,NONE
+1061,2026-06-18,C1061,Customer_61,R005,Subway,Offline,Burger,Veg Burger,1,120,120,60,44,13,3,Cash,Cancelled,4.4,17,Hyderabad,Gachibowli,Zomato,Veg,30,SAVE20
+1062,2026-06-03,C1062,Customer_62,R005,Subway,Online,Biryani,Veg Biryani,2,350,700,350,29,27,294,Card,Delivered,4,26,Vijayawada,Banjara Hills,Zomato,Veg,0,NONE
+1063,2026-06-11,C1063,Customer_63,R005,Subway,Offline,Pizza,Margherita,2,180,360,180,21,20,139,UPI,Delivered,3.7,30,Hyderabad,Banjara Hills,Zomato,Veg,30,FOOD50
+1064,2026-06-16,C1064,Customer_64,R001,KFC,Online,Burger,Veg Burger,2,180,360,180,0,10,170,UPI,Delivered,3.9,22,Mumbai,Gachibowli,Swiggy,Non-Veg,30,SAVE20
+1065,2026-06-26,C1065,Customer_65,R003,Pizza Hut,Online,Biryani,Veg Biryani,2,300,600,300,42,27,231,Cash,Cancelled,4.5,50,Vijayawada,Indiranagar,Zomato,Both,50,WELCOME
+1066,2026-06-10,C1066,Customer_66,R003,Pizza Hut,Offline,Biryani,Veg Biryani,1,300,300,150,20,30,100,Wallet,Pending,4.5,21,Chennai,T Nagar,Shadowfax,Both,50,WELCOME
+1067,2026-06-15,C1067,Customer_67,R005,Subway,Online,Biryani,Veg Biryani,4,250,1000,500,31,27,442,UPI,Delivered,4.8,30,Vijayawada,Indiranagar,Swiggy,Veg,20,SAVE20
+1068,2026-06-30,C1068,Customer_68,R003,Pizza Hut,Offline,Burger,Veg Burger,4,350,1400,700,25,16,659,UPI,Cancelled,4.3,32,Chennai,Madhapur,Swiggy,Both,0,NONE
+1069,2026-06-19,C1069,Customer_69,R001,KFC,Offline,Sandwich,Veg Sandwich,2,180,360,180,0,30,150,Card,Cancelled,4.3,31,Bangalore,Banjara Hills,Shadowfax,Non-Veg,50,SAVE20
+1070,2026-06-16,C1070,Customer_70,R003,Pizza Hut,Online,Sandwich,Veg Sandwich,3,250,750,375,30,10,335,Card,Delivered,4.2,34,Bangalore,T Nagar,Shadowfax,Both,20,WELCOME
+1071,2026-06-16,C1071,Customer_71,R001,KFC,Offline,Biryani,Veg Biryani,3,350,1050,525,0,23,502,UPI,Pending,3.7,23,Hyderabad,Gachibowli,Shadowfax,Non-Veg,50,FOOD50
+1072,2026-06-17,C1072,Customer_72,R002,Dominos,Offline,Burger,Veg Burger,3,120,360,180,29,19,132,Cash,Delivered,3.6,37,Mumbai,Banjara Hills,Zomato,Both,0,NONE
+1073,2026-06-30,C1073,Customer_73,R002,Dominos,Online,Burger,Zinger Burger,3,180,540,270,0,25,245,Card,Delivered,3.5,46,Bangalore,Indiranagar,Swiggy,Both,0,NONE
+1074,2026-06-18,C1074,Customer_74,R005,Subway,Offline,Pizza,Farmhouse,2,350,700,350,25,11,314,UPI,Cancelled,4.1,17,Mumbai,Gachibowli,Zomato,Veg,20,FOOD50
+1075,2026-06-03,C1075,Customer_75,R003,Pizza Hut,Online,Biryani,Chicken Biryani,4,180,720,360,22,23,315,Cash,Delivered,3.7,17,Mumbai,Indiranagar,Swiggy,Both,50,SAVE20
+1076,2026-06-06,C1076,Customer_76,R002,Dominos,Online,Burger,Veg Burger,2,180,360,180,24,23,133,Card,Pending,4.9,23,Mumbai,Gachibowli,Shadowfax,Both,50,FOOD50
+1077,2026-06-26,C1077,Customer_77,R004,Biryani House,Online,Sandwich,Chicken Sandwich,2,220,440,220,22,24,174,Card,Pending,3.6,38,Vijayawada,Banjara Hills,Swiggy,Non-Veg,20,WELCOME
+1078,2026-06-23,C1078,Customer_78,R004,Biryani House,Online,Pizza,Farmhouse,3,120,360,180,0,20,160,Card,Pending,5,19,Mumbai,Banjara Hills,Zomato,Non-Veg,50,WELCOME
+1079,2026-06-16,C1079,Customer_79,R002,Dominos,Offline,Burger,Veg Burger,3,220,660,330,0,19,311,UPI,Pending,3.9,20,Bangalore,Banjara Hills,Swiggy,Both,0,NONE
+1080,2026-06-06,C1080,Customer_80,R001,KFC,Online,Burger,Zinger Burger,3,220,660,330,43,23,264,Wallet,Delivered,4.1,18,Vijayawada,Indiranagar,Zomato,Non-Veg,20,FOOD50
+1081,2026-06-30,C1081,Customer_81,R005,Subway,Offline,Biryani,Veg Biryani,2,180,360,180,36,27,117,UPI,Pending,3.6,31,Chennai,Indiranagar,Swiggy,Veg,20,FOOD50
+1082,2026-06-27,C1082,Customer_82,R003,Pizza Hut,Offline,Burger,Veg Burger,1,300,300,150,36,11,103,UPI,Cancelled,3.6,38,Vijayawada,Madhapur,Shadowfax,Both,0,NONE
+1083,2026-06-15,C1083,Customer_83,R003,Pizza Hut,Offline,Burger,Veg Burger,3,220,660,330,0,15,315,UPI,Delivered,3.6,18,Chennai,T Nagar,Zomato,Both,30,WELCOME
+1084,2026-06-11,C1084,Customer_84,R002,Dominos,Online,Burger,Veg Burger,3,220,660,330,44,23,263,Card,Delivered,3.7,17,Chennai,Banjara Hills,Shadowfax,Both,50,WELCOME
+1085,2026-06-10,C1085,Customer_85,R001,KFC,Online,Sandwich,Veg Sandwich,2,120,240,120,21,27,72,Card,Delivered,3.9,43,Vijayawada,Banjara Hills,Zomato,Non-Veg,20,FOOD50
+1086,2026-06-19,C1086,Customer_86,R004,Biryani House,Offline,Pizza,Margherita,3,350,1050,525,50,17,458,Wallet,Delivered,3.6,34,Chennai,T Nagar,Swiggy,Non-Veg,0,NONE
+1087,2026-06-13,C1087,Customer_87,R003,Pizza Hut,Offline,Sandwich,Chicken Sandwich,2,350,700,350,0,16,334,Wallet,Pending,5,36,Chennai,Banjara Hills,Shadowfax,Both,30,SAVE20
+1088,2026-06-11,C1088,Customer_88,R001,KFC,Online,Sandwich,Veg Sandwich,4,350,1400,700,0,15,685,Cash,Delivered,3.9,20,Vijayawada,T Nagar,Swiggy,Non-Veg,50,FOOD50
+1089,2026-06-15,C1089,Customer_89,R005,Subway,Online,Sandwich,Veg Sandwich,1,220,220,110,48,15,47,UPI,Pending,4.8,33,Chennai,Gachibowli,Swiggy,Veg,0,NONE
+1090,2026-06-27,C1090,Customer_90,R004,Biryani House,Online,Sandwich,Veg Sandwich,4,300,1200,600,27,30,543,Card,Delivered,4.3,43,Vijayawada,Indiranagar,Shadowfax,Non-Veg,0,NONE
+1091,2026-06-01,C1091,Customer_91,R002,Dominos,Online,Burger,Zinger Burger,3,350,1050,525,32,18,475,UPI,Delivered,4.3,24,Vijayawada,Indiranagar,Zomato,Both,50,SAVE20
+1092,2026-06-14,C1092,Customer_92,R002,Dominos,Offline,Pizza,Farmhouse,1,120,120,60,37,27,-4,UPI,Delivered,4.6,43,Vijayawada,Madhapur,Swiggy,Both,50,SAVE20
+1093,2026-06-21,C1093,Customer_93,R005,Subway,Online,Burger,Zinger Burger,1,120,120,60,31,14,15,UPI,Cancelled,3.8,29,Chennai,Gachibowli,Shadowfax,Veg,0,NONE
+1094,2026-06-20,C1094,Customer_94,R001,KFC,Online,Biryani,Veg Biryani,4,220,880,440,0,21,419,Wallet,Delivered,5,38,Mumbai,Gachibowli,Zomato,Non-Veg,30,SAVE20
+1095,2026-06-20,C1095,Customer_95,R004,Biryani House,Offline,Burger,Zinger Burger,4,250,1000,500,0,27,473,Wallet,Pending,4.3,35,Bangalore,T Nagar,Zomato,Non-Veg,50,WELCOME
+1096,2026-06-13,C1096,Customer_96,R002,Dominos,Online,Pizza,Farmhouse,3,120,360,180,49,23,108,UPI,Cancelled,3.7,16,Bangalore,Indiranagar,Shadowfax,Both,20,WELCOME
+1097,2026-06-06,C1097,Customer_97,R001,KFC,Online,Biryani,Chicken Biryani,1,220,220,110,32,10,68,Cash,Pending,4.5,44,Hyderabad,T Nagar,Shadowfax,Non-Veg,50,FOOD50
+1098,2026-06-09,C1098,Customer_98,R001,KFC,Offline,Burger,Zinger Burger,1,350,350,175,43,26,106,Wallet,Pending,4,32,Vijayawada,T Nagar,Swiggy,Non-Veg,30,WELCOME
+1099,2026-06-26,C1099,Customer_99,R005,Subway,Online,Biryani,Chicken Biryani,3,220,660,330,0,12,318,Card,Delivered,3.6,16,Bangalore,T Nagar,Zomato,Veg,30,FOOD50
+1100,2026-06-29,C1100,Customer_100,R002,Dominos,Online,Pizza,Farmhouse,1,300,300,150,35,19,96,Wallet,Delivered,3.6,46,Mumbai,Madhapur,Zomato,Both,0,NONE
